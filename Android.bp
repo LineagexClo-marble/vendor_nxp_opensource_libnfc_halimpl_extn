@@ -79,29 +79,29 @@ cc_defaults {
     ],
 }
 
-cc_library_shared {
-    name: "libnfc_vendor_extn_vnd",
-    stem: "libnfc_vendor_extn",
-    proprietary: true,
-    enabled: true,
-    defaults: [
-        "extn_vnd_defaults",
-    ],
-    export_include_dirs: [
-        "inc/vendor_ext",
-        "src/pal/vendor_ext",
-        "src/features/nci_state_monitor",
-    ],
-    srcs: [
-        "src/pal/vendor_ext/PlatformAbstractionLayer.cpp",
-    ],
-    include_dirs: [
-        "vendor/nxp/opensource/halimpl/snxxx/halimpl_v2/common",
-        "vendor/nxp/opensource/halimpl/snxxx/halimpl_v2/hal",
-        "vendor/nxp/opensource/halimpl/snxxx/halimpl_v2/nfc_extn",
-        "vendor/nxp/opensource/halimpl/snxxx/halimpl_v2/tml",
-    ],
-    shared_libs: [
-        "nfc_nci.nqx.default.hw",
-    ],
-}
+// cc_library_shared {
+//     name: "libnfc_vendor_extn_vnd",
+//     stem: "libnfc_vendor_extn",
+//     proprietary: true,
+//     enabled: true,
+//     defaults: [
+//         "extn_vnd_defaults",
+//     ],
+//     export_include_dirs: [
+//         "inc/vendor_ext",
+//         "src/pal/vendor_ext",
+//         "src/features/nci_state_monitor",
+//     ],
+//     srcs: [
+//         "src/pal/vendor_ext/PlatformAbstractionLayer.cpp",
+//     ],
+//     include_dirs: [
+//         "vendor/nxp/opensource/halimpl/snxxx/halimpl_v2/common",
+//         "vendor/nxp/opensource/halimpl/snxxx/halimpl_v2/hal",
+//         "vendor/nxp/opensource/halimpl/snxxx/halimpl_v2/nfc_extn",
+//         "vendor/nxp/opensource/halimpl/snxxx/halimpl_v2/tml",
+//     ],
+//     shared_libs: [
+//         "nfc_nci.nqx.default.hw",
+//     ],
+// }
